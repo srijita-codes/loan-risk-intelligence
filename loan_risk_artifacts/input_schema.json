@@ -1,0 +1,255 @@
+{
+    "loan_amnt": {
+        "type": "numeric",
+        "default": 9750.0,
+        "min": 500.0,
+        "max": 35000.0
+    },
+    "term": {
+        "type": "numeric",
+        "default": 36.0,
+        "min": 36.0,
+        "max": 60.0
+    },
+    "int_rate": {
+        "type": "numeric",
+        "default": 11.71,
+        "min": 5.42,
+        "max": 24.4
+    },
+    "installment": {
+        "type": "numeric",
+        "default": 277.57,
+        "min": 15.69,
+        "max": 1302.69
+    },
+    "grade": {
+        "type": "categorical",
+        "default": "B",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+        ]
+    },
+    "emp_length": {
+        "type": "categorical",
+        "default": "10+ years",
+        "options": [
+            "1 year",
+            "10+ years",
+            "2 years",
+            "3 years",
+            "4 years",
+            "5 years",
+            "6 years",
+            "7 years",
+            "8 years",
+            "9 years",
+            "< 1 year",
+            "Unknown"
+        ]
+    },
+    "home_ownership": {
+        "type": "categorical",
+        "default": "RENT",
+        "options": [
+            "MORTGAGE",
+            "NONE",
+            "OTHER",
+            "OWN",
+            "RENT"
+        ]
+    },
+    "annual_inc": {
+        "type": "numeric",
+        "default": 59000.0,
+        "min": 4000.0,
+        "max": 6000000.0
+    },
+    "verification_status": {
+        "type": "categorical",
+        "default": "Not Verified",
+        "options": [
+            "Not Verified",
+            "Source Verified",
+            "Verified"
+        ]
+    },
+    "purpose": {
+        "type": "categorical",
+        "default": "debt_consolidation",
+        "options": [
+            "car",
+            "credit_card",
+            "debt_consolidation",
+            "educational",
+            "home_improvement",
+            "house",
+            "major_purchase",
+            "medical",
+            "moving",
+            "other",
+            "renewable_energy",
+            "small_business",
+            "vacation",
+            "wedding"
+        ]
+    },
+    "addr_state": {
+        "type": "categorical",
+        "default": "CA",
+        "options": [
+            "AK",
+            "AL",
+            "AR",
+            "AZ",
+            "CA",
+            "CO",
+            "CT",
+            "DC",
+            "DE",
+            "FL",
+            "GA",
+            "HI",
+            "IA",
+            "ID",
+            "IL",
+            "IN",
+            "KS",
+            "KY",
+            "LA",
+            "MA",
+            "MD",
+            "ME",
+            "MI",
+            "MN",
+            "MO",
+            "MS",
+            "MT",
+            "NC",
+            "NE",
+            "NH",
+            "NJ",
+            "NM",
+            "NV",
+            "NY",
+            "OH",
+            "OK",
+            "OR",
+            "PA",
+            "RI",
+            "SC",
+            "SD",
+            "TN",
+            "TX",
+            "UT",
+            "VA",
+            "VT",
+            "WA",
+            "WI",
+            "WV",
+            "WY"
+        ]
+    },
+    "dti": {
+        "type": "numeric",
+        "default": 13.35,
+        "min": 0.0,
+        "max": 29.99
+    },
+    "delinq_2yrs": {
+        "type": "numeric",
+        "default": 0.0,
+        "min": 0.0,
+        "max": 11.0
+    },
+    "inq_last_6mths": {
+        "type": "numeric",
+        "default": 1.0,
+        "min": 0.0,
+        "max": 8.0
+    },
+    "mths_since_last_delinq": {
+        "type": "numeric",
+        "default": 34.0,
+        "min": 0.0,
+        "max": 120.0
+    },
+    "open_acc": {
+        "type": "numeric",
+        "default": 9.0,
+        "min": 2.0,
+        "max": 44.0
+    },
+    "pub_rec": {
+        "type": "numeric",
+        "default": 0.0,
+        "min": 0.0,
+        "max": 4.0
+    },
+    "revol_bal": {
+        "type": "numeric",
+        "default": 8808.0,
+        "min": 0.0,
+        "max": 149588.0
+    },
+    "revol_util": {
+        "type": "numeric",
+        "default": 49.1,
+        "min": 0.0,
+        "max": 99.9
+    },
+    "total_acc": {
+        "type": "numeric",
+        "default": 20.0,
+        "min": 2.0,
+        "max": 81.0
+    },
+    "pub_rec_bankruptcies": {
+        "type": "numeric",
+        "default": 0.0,
+        "min": 0.0,
+        "max": 2.0
+    },
+    "mths_since_last_delinq_missing": {
+        "type": "numeric",
+        "default": 1.0,
+        "min": 0.0,
+        "max": 1.0
+    },
+    "pub_rec_bankruptcies_missing": {
+        "type": "numeric",
+        "default": 0.0,
+        "min": 0.0,
+        "max": 1.0
+    },
+    "revol_util_missing": {
+        "type": "numeric",
+        "default": 0.0,
+        "min": 0.0,
+        "max": 1.0
+    },
+    "loan_to_income": {
+        "type": "numeric",
+        "default": 0.16363636363636364,
+        "min": 0.0008333333333333334,
+        "max": 0.819672131147541
+    },
+    "credit_history_years": {
+        "type": "numeric",
+        "default": 12.5,
+        "min": 3.0,
+        "max": 42.75
+    },
+    "credit_history_invalid": {
+        "type": "numeric",
+        "default": 0.0,
+        "min": 0.0,
+        "max": 1.0
+    }
+}
